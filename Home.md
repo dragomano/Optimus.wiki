@@ -1,1 +1,1 @@
-Welcome to the Optimus-Brave wiki!
+Welcome to the Optimus wiki!
